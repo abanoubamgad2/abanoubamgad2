@@ -4,7 +4,9 @@
 
 Computer Science graduate from Tanta University (2026). Currently in the 9-month .NET Enterprise Solutions Development & Architecture program at ITI Tanta.
 
-I am currently building a job-applications API.
+### Projects
+
+**[ApplyTrack](https://github.com/abanoubamgad2/applytrack)** - job application tracker REST API in ASP.NET Core 9 with EF Core, JWT auth, Docker and xUnit integration tests.
 
 ### Stack
 
